@@ -3,44 +3,44 @@
 
 Tiny RISCV CPU. Originally based on Sarah L. Harris MIPS CPU ("Digital Design and Computer Arhitecture" by David Money Harris and Sarah L Harris) and [schoolMIPS](https://github.com/MIPSfpga/schoolMIPS) project. Supports only a subset of RISCV commands.
 
-![schoolRISCV](/img/schoolRISCV.gif)
+[[/img/schoolRISCV.gif|schoolRISCV]]
 
 ## Step by step
 
-![00](/img/00.png)
+[[/img/00.png|00]]
 
-![01](/img/01.png)
+[[/img/01.png|01]]
 
-![02](/img/02.png)
+[[/img/02.png|02]]
 
-![03](/img/03.png)
+[[/img/03.png|03]]
 
-![04](/img/04.png)
+[[/img/04.png|04]]
 
-![05](/img/05.png)
+[[/img/05.png|05]]
 
-![06](/img/06.png)
+[[/img/06.png|06]]
 
-![07](/img/07.png)
+[[/img/07.png|07]]
 
-![08](/img/08.png)
+[[/img/08.png|08]]
 
-![09](/img/09.png)
+[[/img/09.png|09]]
 
-![10](/img/10.png)
+[[/img/10.png|10]]
 
-![11](/img/11.png)
+[[/img/11.png|11]]
 
-![12](/img/12.png)
+[[/img/12.png|12]]
 
-![13](/img/13.png)
+[[/img/13.png|13]]
 
-![14](/img/14.png)
+[[/img/14.png|14]]
 
-![15](/img/15.png)
+[[/img/15.png|15]]
 
-![16](/img/16.png)
+[[/img/16.png|16]]
 
-![17](/img/17.png)
+[[/img/17.png|17]]
 
-![18](/img/18.png)
+[[/img/18.png|18]]
