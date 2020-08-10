@@ -18,8 +18,8 @@ actions = [
     "idle",
     "show",
     "hide",
-    "show_except",
-    "hide_except",
+    "show_only",
+    "hide_only",
 ]
 
 def main():
@@ -35,10 +35,10 @@ def main():
         force_visibility (nodes, True, apply_list=args.name)
     if args.action_type == "hide":
         force_visibility (nodes, False, apply_list=args.name)
-    if args.action_type == "show_except":
-        force_visibility (nodes, True, except_list=args.name)
-    if args.action_type == "hide_except":
+    if args.action_type == "show_only":
         force_visibility (nodes, False, except_list=args.name)
+    if args.action_type == "hide_only":
+        force_visibility (nodes, True, except_list=args.name)
 
     # print layers list
     info = layers_filter(nodes, list_visible=args.list_visible or args.list, \
