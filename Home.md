@@ -44,3 +44,11 @@ Tiny RISCV CPU. Originally based on Sarah L. Harris MIPS CPU ("Digital Design an
 [[/img/17.png|17]]
 
 [[/img/18.png|18]]
+
+[[/img/19.png|19]]
+
+[[/img/20.png|20]]
+
+[[/img/21.png|21]]
+
+[[/img/22.png|22]]
