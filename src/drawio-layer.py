@@ -5,7 +5,8 @@
 
 """
 Layer management script for github.com/jgraph/drawio
-Allows to list
+Allows to list/show/hide layers on diagram page
+Tested with draw.io 13.6.2
 """
 
 import argparse
