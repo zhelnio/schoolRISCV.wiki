@@ -40,11 +40,10 @@ def main():
     if args.action_type == "hide_except":
         force_visibility (nodes, False, except_list=args.name)
 
-    # list data
-    if args.list and not args.verbose:
-        layers_list_simple(nodes)
-    if args.list and args.verbose:
-        layers_list_verbose(nodes)
+    # print layers list
+    info = layers_filter(nodes, list_visible=args.list_visible or args.list, \
+                                list_hidden=args.list_hidden or args.list )
+    layers_print(info, args.verbose)
 
     # save changes
     if args.action_type != "idle":
@@ -58,7 +57,9 @@ def parse_args():
 
     parser.add_argument("file", type=str, help="file name")
     parser.add_argument("-l", "--list",    action='store_true', help="list layers")
-    parser.add_argument("-v", "--verbose", action='store_true', help="verbose mode")
+    parser.add_argument("-lv", "--list-visible", action='store_true', help="list visible layers")
+    parser.add_argument("-lh", "--list-hidden", action='store_true', help="list hidden layers")
+    parser.add_argument("-V", "--verbose", action='store_true', help="verbose mode")
     parser.add_argument("-p", "--page-index", type=int, default=0, help="selects a specific page")
     parser.add_argument("-n", "--name", type=str, nargs='+', help="layer names", default=[])
     parser.add_argument("-t", "--action-type", choices=actions, default="idle",
@@ -98,19 +99,24 @@ def get_layer_visibility(node) -> bool:
 def set_layer_visibility(node, visible=True):
     node.attrib['visible'] = '1' if visible else '0'
 
-def layers_list_simple(nodes=[]):
+def layers_filter(nodes=[], list_visible=True, list_hidden=True):
+    data = []
+
     for node in nodes:
         layer_name = get_layer_name(node)
-        print(layer_name)
+        layer_visible = get_layer_visibility(node)
 
-def layers_list_verbose(nodes=[]):
-    table = []
-    for node in nodes:
-        table.append([
-            get_layer_name(node),
-            1 if get_layer_visibility(node) else 0
-        ])
-    print(tabulate(table, tablefmt="plain"))
+        if (list_visible and layer_visible) or \
+        (list_hidden  and not layer_visible):
+            data.append([layer_name, layer_visible])
+    return data
+
+def layers_print(data, verbose=False):
+    if verbose:
+        print(tabulate(data, tablefmt="plain"))
+    else:
+        for item in data:
+            print(item[0])
 
 def force_visibility(nodes=[], visible:bool=False, except_list=[], apply_list=[]):
     for node in nodes:
