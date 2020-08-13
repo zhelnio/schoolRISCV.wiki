@@ -17,6 +17,8 @@ Stanislav Zhelnio, 2020
 
 ---
 
+<!-- paginate: true -->
+
 ## Благодарности
 
 - David Harris & Sarah Harris
@@ -720,3 +722,7 @@ David Harris & Sarah Harris
 
 - Syntacore SCR1
 https://github.com/syntacore/scr1
+
+---
+
+## Ваши вопросы?
