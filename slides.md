@@ -19,8 +19,10 @@ Stanislav Zhelnio, 2020
 
 ## Благодарности
 
+- David Harris & Sarah Harris
 - Юрий Панчул
 - Александр Романов
+- IVA Technologies
 
 ---
 
@@ -35,7 +37,7 @@ Stanislav Zhelnio, 2020
 
 ## Микроархитектура
 
-![bg right 45%](src/ma.png)
+![bg right 45%](png/ma.png)
 
 - аппаратная реализация архитектуры в виде схемы
 
@@ -54,6 +56,12 @@ Stanislav Zhelnio, 2020
 - 9 инструкций: **add**, **or**, **srl**, **sltu**, **sub**, **addi**, **lui**, **beq**, **bne**
 
 ...и этого уже достаточно, чтобы посчитать квадратный корень!
+
+---
+
+## Спецификация RISC-V
+
+![h:500 center](png/riscv_spec.png)
 
 ---
 
@@ -76,6 +84,13 @@ Stanislav Zhelnio, 2020
 ## ADDI: выборка инструкции
 
 ![h:600 center](img/cpu_01.png)
+
+---
+
+## ADDI: спецификация
+
+![w:1080 center](png/riscv_addi.png)
+![w:1080 center](png/riscv_immi.png)
 
 ---
 
@@ -121,6 +136,12 @@ Stanislav Zhelnio, 2020
 
 ---
 
+## ADD: спецификация
+
+![w:1080 center](png/riscv_add.png)
+
+---
+
 ## ADD: выборка операнда rs1
 
 ![h:600 center](img/cpu_09.png)
@@ -145,9 +166,23 @@ Stanislav Zhelnio, 2020
 
 ---
 
+## LUI: спецификация
+
+![w:1080 center](png/riscv_lui.png)
+...
+![w:1080 center](png/riscv_immu.png)
+
+---
+
 ## LUI: декодирование и передача константы
 
 ![h:600 center](img/cpu_13.png)
+
+---
+
+## BEQ: спецификация
+
+![w:1080 center](png/riscv_bne.png)
 
 ---
 
@@ -427,6 +462,12 @@ assign wd3 = wdSrc ? immU : aluResult;
 
 ---
 
+## Код операции: спецификация
+
+![h:620 center](png/riscv_iset.png)
+
+---
+
 ## Сигналы управления 2
 
 ![h:600 center](img/cu_01.png)
@@ -657,6 +698,25 @@ module sr_control
 
 ## Структура проекта и подключение периферии
 
-![h:600 center](src/board.png)
+![h:600 center](png/board.png)
 
 ---
+
+## Программирование системы
+
+![h:600 center](img/program_flow.png)
+
+---
+
+## Что дальше?
+
+- Цифровая схемотехника и архитектура компьютера
+David Harris & Sarah Harris
+ДМК Пресс
+
+- Цифровой синтез: практический курс
+Александр Романов & Юрий Панчул
+ДМК Пресс
+
+- Syntacore SCR1
+https://github.com/syntacore/scr1

@@ -14,7 +14,9 @@ FILE_PNG = $(shell seq -f "cpu_%02g.png" 0 22)
 FILE_PNG += $(shell seq -f "cu_%02g.png" 0 25)
 FILE_GIF = schoolRISCV.gif
 
-all: $(FILE_PNG) $(FILE_GIF)
+all: $(FILE_PNG) \
+	 $(FILE_GIF) \
+	 program_flow.png
 
 clean:
 	rm -f $(TEMP_XML)
@@ -115,3 +117,6 @@ LAYER1_25_1 = 0_Border 5_3_BNE_table_final 0_CPU
 cu_%.png: $(TEMP_XML)
 	$(LAYER0_BIN) $(LAYERS_OPT1_PNG) --name $(LAYER1_$*_1)
 	$(DRAWIO_BIN) $(DRAWIO_OPT1_PNG) --output $@
+
+program_flow.png: $(DRAWIO_SRC)
+	$(DRAWIO_BIN) --export --page-index 4 $< --output $@
